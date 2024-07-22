@@ -12,3 +12,4 @@ Github Issues:
 * 🫳 Needs extra action for issue dependencies ( we can use https://github.com/marketplace/actions/dependent-issues )
 * 👍 Appears to have even more webhooks than Jira
 * 👍 Has webhook R&D tools
+* 👍 No issues with scaling (https://github.com/facebook/react)
