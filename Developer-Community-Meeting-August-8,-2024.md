@@ -1,4 +1,4 @@
-# Minutes
+## Minutes
 * The purpose of this meeting is to talk about the developer guidelines in an open forum. 
 * There was a lot of discussion regarding whether or not we should go through the document to propose what we want to propose to the larger group. In the end it was decided to move forward knowing nothing is going to be set in stone
 * The rules that were proposed to be proposed are all listed here: https://docs.google.com/document/d/19NAzjibuPogslq5HhVuE4kR_vooVzWDAtOfCWh1hfBw/edit
